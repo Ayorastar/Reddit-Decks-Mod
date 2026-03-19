@@ -1,0 +1,16 @@
+{
+	"id": "redditdecks",
+	"name": "RedditDecks",
+	"display_name": "Reddit Decks",
+	"author": ["Bretton"],
+	"description": "Stole some decks from reddit lol",
+	"prefix": "RedditDecks",
+	"main_file": "redditdecks.lua",
+	"priority": 1,
+	"badge_colour": "006A00",
+	"badge_text_colour": "FBA105",
+	"version": "1.0.0",
+	"dependencies": [
+		"Steamodded (>=1.0.0~BETA-0404a)" 
+	]
+}
